@@ -1,7 +1,7 @@
 # Data & model outputs
 datasets/
 runs/
-*.pt
+
 
 # Reports (dùng wildcard tránh lỗi encoding tên tiếng Việt)
 *.docx
