@@ -1,0 +1,6 @@
+train: datasets/images/train/
+val: datasets/images/val/
+
+# Classes
+nc: 1
+names: ['license_plate']
